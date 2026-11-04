@@ -1,15 +1,17 @@
 # sitecore-find-content
 
-**Which Sitecore item is this page actually using?**
+**See some text on a page and want to know which component and field it comes from? Ask, and get the answer in seconds.**
 
-You edit a field, publish, refresh — and nothing changes. Usually the page reads
-from a different item than the one you edited: a shared datasource under another
-page, a copied content tree, a component GraphQL query that pulls fields from
-child items, or a dictionary entry instead of a field.
+Paste the text and the page path. `sitecore-find-content` asks Sitecore
+Experience Edge what that published page really renders, and tells you the
+**component**, the **item** and the **field** (or **dictionary key**) that holds
+it. No more clicking through the content tree or guessing in the Page Builder.
 
-`sitecore-find-content` asks Sitecore Experience Edge what a published route
-really renders, and tells you the exact **item and field** (or **dictionary key**)
-that holds a piece of text.
+It is especially handy when you edit a field, publish, refresh — and nothing
+changes. Usually the page reads from a different item than the one you edited:
+a shared datasource under another page, a copied content tree, a component
+GraphQL query that pulls fields from child items, or a dictionary entry instead
+of a field.
 
 ```bash
 npx sitecore-find-content --route /about-us --site contoso --text "You have a new account"
