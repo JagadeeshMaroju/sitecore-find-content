@@ -1,0 +1,69 @@
+{
+  "sitecore": {
+    "route": {
+      "name": "about-us",
+      "fields": {
+        "Title": { "value": "About Us" },
+        "NavigationTitle": { "value": "About" }
+      },
+      "placeholders": {
+        "headless-main": [
+          {
+            "uid": "1",
+            "componentName": "Hero",
+            "dataSource": "{11111111-1111-1111-1111-111111111111}",
+            "fields": {
+              "Heading": { "value": "Welcome to <strong>Contoso</strong>" },
+              "Cta": {
+                "value": { "href": "", "linktype": "internal", "text": "Learn more", "id": "{99999999-9999-9999-9999-999999999999}" }
+              },
+              "SecondaryCta": { "value": { "href": "" } }
+            },
+            "placeholders": {
+              "hero-content": [
+                {
+                  "uid": "2",
+                  "componentName": "Promo",
+                  "dataSource": "22222222-2222-2222-2222-222222222222",
+                  "fields": {
+                    "Body": { "value": "<p>Contact our&nbsp;team today</p>" },
+                    "RelatedLinks": [
+                      {
+                        "id": "33333333-3333-3333-3333-333333333333",
+                        "name": "Careers",
+                        "fields": { "Title": { "value": "Join our team" } }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "uid": "3",
+            "componentName": "AccountModal",
+            "dataSource": "",
+            "fields": {
+              "data": {
+                "page": {
+                  "children": {
+                    "results": [
+                      {
+                        "id": "44444444444444444444444444444444",
+                        "path": "/sitecore/content/contoso/Home/About/Page Components/AccountModal",
+                        "fields": [
+                          { "name": "ModalTitle", "jsonValue": { "value": "You have a new account" } },
+                          { "name": "ManageUrl", "jsonValue": { "value": { "href": "", "linktype": "internal" } } }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

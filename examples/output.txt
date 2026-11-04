@@ -1,0 +1,22 @@
+$ npx sitecore-find-content --route /about-us --site contoso --text "You have a new account"
+
+Route /about-us  site=contoso  lang=en
+Page item: /sitecore/content/contoso/Home/About-Us
+
+headless-header > Navigation
+    datasource: /sitecore/content/contoso/Data/Navigation/Main [Navigation]
+headless-main > Hero
+    datasource: /sitecore/content/contoso/Home/About-Us/Data/Hero [Hero]
+    WARNING empty internal link (target missing or unpublished?): Cta on /sitecore/content/contoso/Home/About-Us/Data/Hero [Hero]
+headless-main > AccountModal
+    datasource: /sitecore/content/contoso/Home/About-Us/Data/Account Modal [AccountModal]
+
+Searching for "You have a new account"
+
+  headless-main > AccountModal
+    item:  /sitecore/content/contoso/Home/Shared/Page Components/AccountModal [AccountModal]
+    field: ModalTitle
+    value: "You have a new account"
+
+  dictionary key: Account.NewAccountTitle
+    value: "You have a new account"

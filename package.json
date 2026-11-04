@@ -1,0 +1,41 @@
+{
+  "name": "sitecore-find-content",
+  "version": "0.1.0",
+  "description": "Find which Sitecore item and field a page's content comes from, using Experience Edge GraphQL (XM Cloud).",
+  "type": "module",
+  "bin": {
+    "sitecore-find-content": "bin/find-content.mjs"
+  },
+  "exports": {
+    ".": "./src/lib.mjs",
+    "./edge": "./src/edge.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "find-content": "node bin/find-content.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "sitecore",
+    "xm-cloud",
+    "experience-edge",
+    "graphql",
+    "headless",
+    "content-sdk",
+    "jss",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
