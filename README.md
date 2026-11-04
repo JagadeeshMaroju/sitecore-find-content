@@ -213,4 +213,3 @@ Sitecore access.
 
 MIT
 
-This project is not affiliated with or endorsed by Sitecore.
