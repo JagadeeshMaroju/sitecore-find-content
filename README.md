@@ -113,6 +113,25 @@ Add the server to your client's MCP config. For Claude Code, put this in
 
 From a clone instead of npm, see [SETUP.md](SETUP.md#6-use-it-from-your-ai-assistant).
 
+### How is this different from the Sitecore Marketer MCP?
+
+Sitecore's [Marketer MCP](https://doc.sitecore.com/sai/en/users/sitecoreai/sitecore-marketer-mcp-server.html)
+can list a page's components with their datasource items, and it does far more:
+creating pages, personalization, A/B tests, brand kits and briefs.
+`sitecore-find-content` is narrower, built around one question: where does this
+text come from?
+
+| | sitecore-find-content | Marketer MCP |
+|---|---|---|
+| Dictionary entries | Yes | No dictionary tool |
+| Dead internal links (empty `href`) | Yes | No |
+| What it reads | **Published** content on Edge, which is what visitors see | Content in the authoring system, which may not be published yet |
+| Compare environments (QA, UAT) | Yes, by name | One tenant per sign-in |
+| Access needed | An Edge context id; read-only | Sitecore sign-in; it can also create, edit, move and delete content |
+
+They work well together: use this tool to find the item and field, and the
+Marketer MCP to make the edit.
+
 ## Requirements
 
 - Node.js 18 or later
