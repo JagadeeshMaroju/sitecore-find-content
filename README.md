@@ -208,8 +208,3 @@ npm test
 Tests run against a saved layout fixture in `test/fixtures`, and the MCP tests
 start the real server against a local fake Edge endpoint, so they need no
 Sitecore access.
-
-## License
-
-MIT
-
