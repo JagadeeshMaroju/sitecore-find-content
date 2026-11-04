@@ -31,6 +31,10 @@ Searching for "You have a new account"
 
 See [examples/output.txt](examples/output.txt) for a full run.
 
+> **Not on npm yet?** Until the package is published, `npx sitecore-find-content`
+> will not find it. Clone this repo and follow [SETUP.md](SETUP.md); every example
+> here works with `node bin/find-content.mjs` in place of `npx sitecore-find-content`.
+
 ## What it does
 
 - Lists every rendering on the route in page order, with its placeholder path,

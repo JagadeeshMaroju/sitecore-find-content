@@ -68,6 +68,24 @@ Find where a piece of text comes from:
 node bin/find-content.mjs --env-file ~/.sitecore-find-content.env --route /about-us --text "Contact our team"
 ```
 
+The README's examples start with `npx sitecore-find-content`, which downloads the
+package from npm. From a clone, use `node bin/find-content.mjs` instead (or
+`sitecore-find-content` after `npm link`, below); the options are the same. For
+example, the README's
+
+```bash
+npx sitecore-find-content --route /about-us --site contoso --text "You have a new account"
+```
+
+is, from the clone:
+
+```bash
+node bin/find-content.mjs --env-file ~/.sitecore-find-content.env --route /about-us --site contoso --text "You have a new account"
+```
+
+`--env-file` supplies the context id (the clone has no `.env.local` of its own),
+and `--site` overrides `SITECORE_SITE_NAME` from your settings file.
+
 Check another environment by naming the variable that holds its id:
 
 ```bash
